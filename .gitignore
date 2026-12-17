@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Cache
+aquaguard_cache/
+.cache/
+
+# IDE
+.vscode/
+.idea/.env
